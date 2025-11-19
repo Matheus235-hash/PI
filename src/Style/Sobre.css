@@ -1,0 +1,10 @@
+section {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.Texto{
+    padding: 40px;
+    font-size: 20px;
+}
